@@ -1,0 +1,9 @@
+numpy>=1.21.0
+matplotlib>=3.5.0
+pillow>=9.0.0
+tqdm>=4.62.0
+
+# Optional dependencies for advanced features
+# opencv-python>=4.5.0  # For image processing
+# open3d>=0.15.0  # For 3D visualization
+# pyopenvdb>=1.0.0  # For VDB file reading

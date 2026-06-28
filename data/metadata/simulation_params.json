@@ -1,0 +1,59 @@
+{
+  "simulation_software": "EmberGen",
+  "version": "1.1.0",
+  "vdb_format": "OpenVDB",
+  "grid_resolution": [256, 256, 256],
+  "voxel_size": 0.01,
+  "simulation_time": 5.0,
+  "timestep": 0.04166667,
+  "frame_rate": 24,
+  "total_frames": 120,
+  "emitter_configuration": {
+    "emitter_type": "sphere",
+    "position": [0.0, 0.0, 0.0],
+    "radius": 0.3,
+    "emission_rate": 100.0
+  },
+  "physical_properties": {
+    "temperature_range": [300, 1500],
+    "temperature_unit": "Kelvin",
+    "density_range": [0.0, 1.0],
+    "velocity_scale": 1.0,
+    "buoyancy": 2.0,
+    "vorticity": 0.5,
+    "dissipation": 0.02,
+    "cooling_rate": 0.1
+  },
+  "smoke_rendering_properties": {
+    "base_color": [0.8, 0.8, 0.8],
+    "emission_color": [1.0, 0.5, 0.2],
+    "opacity_multiplier": 0.5,
+    "scattering_coefficient": 0.8,
+    "absorption_coefficient": 0.3,
+    "shadow_density": 0.7,
+    "self_shadowing": true
+  },
+  "environment": {
+    "gravity": [0.0, -9.81, 0.0],
+    "wind_velocity": [0.0, 0.0, 0.0],
+    "ambient_temperature": 293.15,
+    "pressure": 101325.0
+  },
+  "rendering_settings": {
+    "samples_per_pixel": 256,
+    "max_ray_depth": 10,
+    "volume_step_size": 0.01,
+    "background_color": [0.0, 0.0, 0.0, 0.0],
+    "lighting": {
+      "type": "environment",
+      "intensity": 1.0,
+      "hdri_path": "studio_lighting.hdr"
+    }
+  },
+  "export_settings": {
+    "vdb_compression": "blosc",
+    "grid_names": ["density", "temperature", "velocity", "fuel"],
+    "export_interval": 1,
+    "coordinate_system": "right_handed_y_up"
+  }
+}

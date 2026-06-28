@@ -1,0 +1,89 @@
+{
+  "vdb_sequence_name": "smoke_simulation_001",
+  "total_vdb_files": 120,
+  "vdb_files": [
+    "smoke_0000.vdb",
+    "smoke_0001.vdb",
+    "smoke_0002.vdb"
+  ],
+  "vdb_file_pattern": "smoke_%04d.vdb",
+  "frame_range": [0, 119],
+  "grids": {
+    "density": {
+      "type": "float",
+      "description": "Smoke density field",
+      "value_range": [0.0, 1.0],
+      "background_value": 0.0
+    },
+    "temperature": {
+      "type": "float",
+      "description": "Temperature field in Kelvin",
+      "value_range": [293.15, 1500.0],
+      "background_value": 293.15
+    },
+    "velocity": {
+      "type": "vec3f",
+      "description": "Velocity field (vx, vy, vz)",
+      "value_range": [-10.0, 10.0],
+      "background_value": [0.0, 0.0, 0.0]
+    },
+    "fuel": {
+      "type": "float",
+      "description": "Fuel concentration",
+      "value_range": [0.0, 1.0],
+      "background_value": 0.0
+    }
+  },
+  "bounding_box": {
+    "description": "Active voxel bounding box in world space",
+    "min": [-1.28, -0.28, -1.28],
+    "max": [1.28, 2.84, 1.28],
+    "center": [0.0, 1.28, 0.0],
+    "size": [2.56, 3.12, 2.56]
+  },
+  "voxel_grid": {
+    "resolution": [256, 256, 256],
+    "voxel_size": 0.01,
+    "total_voxels": 16777216,
+    "active_voxels_avg": 450000,
+    "sparsity": "approximately 97% sparse"
+  },
+  "transform": {
+    "description": "Transformation from voxel space to world space",
+    "scale": [1.0, 1.0, 1.0],
+    "rotation_euler": [0.0, 0.0, 0.0],
+    "rotation_quaternion": [1.0, 0.0, 0.0, 0.0],
+    "translation": [0.0, 0.0, 0.0],
+    "transform_matrix": [
+      [0.01, 0.0, 0.0, -1.28],
+      [0.0, 0.01, 0.0, -0.28],
+      [0.0, 0.0, 0.01, -1.28],
+      [0.0, 0.0, 0.0, 1.0]
+    ]
+  },
+  "file_info": {
+    "average_file_size_mb": 15.3,
+    "compression": "blosc",
+    "compression_ratio": 8.2,
+    "total_sequence_size_gb": 1.84
+  },
+  "temporal_info": {
+    "start_time": 0.0,
+    "end_time": 4.958333,
+    "time_step": 0.04166667,
+    "fps": 24
+  },
+  "coordinate_system": {
+    "type": "right_handed_y_up",
+    "x_axis": "right",
+    "y_axis": "up",
+    "z_axis": "forward",
+    "units": "meters"
+  },
+  "rendering_notes": {
+    "camera_target": [0.0, 1.0, 0.0],
+    "recommended_camera_distance": 3.0,
+    "volume_center": [0.0, 1.28, 0.0],
+    "suggested_fov": 50.0
+  }
+}
